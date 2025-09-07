@@ -1,0 +1,20 @@
+NC_000017.11:c4 cactgagaagcgtgcagctgagaggcatccagaaaagtatcagggtagttctgtttcaaa
+del_C           ----------------------aggcatccagaaaagtatcagggtagttctgtttcaaa
+                                      **************************************
+
+NC_000017.11:c4 cttgcatgtggagccatgtggcacaaatactcatgccagctcattacagcatgagaacag
+del_C           cttgcatgtggagccatgtggcacaaatactcatgccagctcattacagcatgagaacag
+                ************************************************************
+
+NC_000017.11:c4 cagtttattactcactaaagacagaatgaatgtagaaaaggctgaattctgtaataaaag
+del_C           cagtttattactcactaaaga-agaatgaatgtagaaaaggctgaattctgtaataaaag
+                ********************* **************************************
+
+NC_000017.11:c4 caaacagcctggcttagcaaggagccaacataacagatgggctggaagtaaggaaacatg
+del_C           caaacagcctggcttagcaaggagccaacataacagatgggctggaagtaaggaaacatg
+                ************************************************************
+
+NC_000017.11:c4 taatgataggcggactcccagcacagaaaaaaaggtagatctgaatgctgatcccctgtg
+del_C           taatgataggcggactccca----------------------------------------
+                ********************                                        
+
